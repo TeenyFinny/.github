@@ -54,9 +54,9 @@ TeenyFinny는 부모와 자녀가 함께 사용하는 어린이 금융 교육 �
     <td>🧒 목표 달성</td>
   </tr>
   <tr>
-    <td><img src="assets/goal-child.gif" alt="목표 생성 gif" width="250"/></td>
-    <td><img src="assets/goal-parent.gif" alt="목표 계좌 개설 gif" width="250"/></td>
-    <td><img src="assets/goal-done.gif" alt="목표 달성 gif" width="250"/></td>
+    <td><img src="../assets/goal-child.gif" alt="목표 생성 gif" width="240"/></td>
+    <td><img src="../assets/goal-parent.gif" alt="목표 계좌 개설 gif" width="240"/></td>
+    <td><img src="../assets/goal-done.gif" alt="목표 달성 gif" width="240"/></td>
   </tr>
 </table>
 
@@ -77,9 +77,9 @@ TeenyFinny는 부모와 자녀가 함께 사용하는 어린이 금융 교육 �
     <td>🧒 용돈 피드백 확인</td>
   </tr>
   <tr>
-    <td><img src="assets/allowance-autotransfer.gif" alt="자동이체 설정 gif" width="250"/></td>
-    <td><img src="assets/allowance-parent.gif" alt="용돈 리포트 피드백 작성 gif" width="250"/></td>
-    <td><img src="assets/allowance-child.gif" alt="용돈 피드백 확인 gif" width="250"/></td>
+    <td><img src="../assets/allowance-autotransfer.gif" alt="자동이체 설정 gif" width="240"/></td>
+    <td><img src="../assets/allowance-parent.gif" alt="용돈 리포트 피드백 작성 gif" width="240"/></td>
+    <td><img src="../assets/allowance-child.gif" alt="용돈 피드백 확인 gif" width="240"/></td>
   </tr>
 </table>
 
@@ -98,8 +98,8 @@ TeenyFinny는 부모와 자녀가 함께 사용하는 어린이 금융 교육 �
     <td>🧒 주식 매수 (증권사에서 이루어짐)</td>
   </tr>
   <tr>
-    <td><img src="assets/investment-api.gif" alt="투자 대시보드 gif" width="250"/></td>
-    <td><img src="assets/investment-buy.gif" alt="주식 매수 gif" width="250"/></td>
+    <td><img src="../assets/investment-api.gif" alt="투자 대시보드 gif" width="240"/></td>
+    <td><img src="../assets/investment-buy.gif" alt="주식 매수 gif" width="240"/></td>
   </tr>
 </table>
 
@@ -118,7 +118,7 @@ TeenyFinny는 부모와 자녀가 함께 사용하는 어린이 금융 교육 �
     <td>🧒 금융 지식 퀴즈</td>
   </tr>
   <tr>
-    <td><img src="assets/quiz.gif" alt="금융 퀴즈 gif" width="250"/></td>
+    <td><img src="../assets/quiz.gif" alt="금융 퀴즈 gif" width="240"/></td>
   </tr>
 </table>
 
@@ -136,8 +136,8 @@ TeenyFinny는 부모와 자녀가 함께 사용하는 어린이 금융 교육 �
     <td>👨‍👩‍👧‍👦 가족 OTP 등록</td>
   </tr>
   <tr>
-    <td><img src="assets/family-child.gif" alt="가족 OTP 등록 gif" width="250"/></td>
-    <td><img src="assets/family-parent.gif" alt="가족 OTP 등록 gif" width="250"/></td>
+    <td><img src="../assets/family-child.gif" alt="가족 OTP 등록 gif" width="240"/></td>
+    <td><img src="../assets/family-parent.gif" alt="가족 OTP 등록 gif" width="240"/></td>
   </tr>
 </table>
 

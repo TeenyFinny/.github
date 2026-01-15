@@ -184,14 +184,4 @@ TeenyFinny는 부모와 자녀가 함께 사용하는 어린이 금융 교육 �
 - 투자를 통한 금융 시장 이해
 - 소비 패턴 분석을 통한 예산 관리 학습
 
-## 🛠 기술 스택
-
-- **Frontend**: ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white) ![Zustand](https://img.shields.io/badge/Zustand-18181B?style=flat)
-
-- **Backend**: ![Java](https://img.shields.io/badge/Java_17-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=springsecurity&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-
-- **Testing**: ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat&logo=sonarqube&logoColor=white) ![JaCoCo](https://img.shields.io/badge/JaCoCo-EC1C24?style=flat) ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat&logo=cypress&logoColor=white)
-
-자세한 기술 스택 정보는 각 레포지토리의 **README.md** 에서 확인할 수 있습니다.
-
 **TeenyFinny와 함께 아이들의 금융 교육을 시작해보세요! 💰✨**
